@@ -11,6 +11,7 @@ Working knowledge base for an AI agent that audits, cleans up and automates the 
 | `walkthrough/ui_notes.md` | What the real screens look like, verified in the live account. Wins over the reference when they disagree. |
 | `audits/2026-11-07_audit.md` | First full audit of the account, with findings and recommended cleanup order. |
 | `audits/2026-11-27_cellar_capacity.md` | Cellar capacity from Ollie tanks and recipes: about 6,100 bbl/yr today (lagering in brites, spill to fermenters); what Stage 2 must add for the recap plan |
+| `processes/taproom-pull-procedure.md` | **The taproom pull procedure** (ask for it by that name): step by step for the $0 Ollie invoice + QuickBooks Taproom - Internal invoice, the automatic close-out, weekly and month-end checks (production walk-in count), fixing mistakes. Showroom is Ollie-only (counts via Toast). |
 | `processes/finished-goods-and-taproom-transfers.md` | How finished goods are created (packaging) and depleted ($0 Sales invoices), the taproom transfer routine, and the QuickBooks connection plan. |
 
 ## Ground rules for the agent
