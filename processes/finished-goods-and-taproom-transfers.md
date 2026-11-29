@@ -24,6 +24,7 @@ QBO effect (once reconnected): JE debit Finished Goods, credit W.I.P. + packagin
 | RVA Basic City | Kegs to RVA | Bask RVA LLC is a separate company: real sales, not internal transfers. The 8 old "overdue" RVA invoices (~$24.0K) are likely real intercompany balances; review with the CPA before marking paid |
 
 ## Warehouse routine for a taproom pull
+Full step-by-step: `processes/taproom-pull-procedure.md` (updated 2026-11-28).
 1. Ollie → Sales → New invoice → customer **Taproom Sales/Transfer** → pick each keg/case from its lot → price $0.00 → Save.
 2. QuickBooks invoice to **Taproom - Internal**, location DISTRIBUTION, same items and quantities at wholesale, no keg deposit or excise lines, memo = Ollie invoice #.
 
